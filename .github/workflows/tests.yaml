@@ -14,7 +14,7 @@ env:
   # StackRox internal certificate for central is issued for this name.
   ROX_INTERNAL_CENTRAL_NAME: 'central.stackrox'
   # Frozen test data published by https://github.com/stackrox/stackrox/pull/23544.
-  SCANNER_V4_MATCHER_VULNERABILITIES_URL: https://definitions.stackrox.io/v4/vulnerability-bundles/ci-minimal-bab3cec6e362f74bbe0c4f6a2e552ce1bac983feb836c449929f20cfd88bf4ce/vulnerabilities.zip
+  SCANNER_V4_MATCHER_VULNERABILITIES_URL: https://definitions.stackrox.io/v4/vulnerability-bundles/ci-preview-pr-23544-cfcc4ba31ab69297ad10d05844f1086aeff6c29b/vulnerabilities.zip
 
 jobs:
   build:
